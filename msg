@@ -2,7 +2,7 @@
   {
     "title": "3.0.5正式版发布",
     "icon": "https://img.icons8.com/?size=100&id=zSH66jP4NK8n&format=png&color=000000",
-    "description": "1. 外部 CLI 智能体接入：可接入 Claude Code、Codex、DSH、Hermes<br>2.增加3D桌宠功能，3D 人物（VRM）接入、动作表情、口型、待机表现<br>3.拖拽/甩飞物理、贴边斜站、甩动聊天、碰撞音效、OBS 直播抓取<br>4.Qwen 云端 ASR、AEC 独立声道、元音口型、桌宠端音频播放",
+    "description": "1. 外部 CLI 智能体接入：可接入 Claude Code、Codex、DSH、Hermes<br>2.增加3D桌宠功能，3D 人物（VRM）接入、动作表情、口型、待机表现<br>3.拖拽/甩飞物理、贴边斜站、甩动聊天、碰撞音效、OBS 直播抓取<br>4.Qwen 云端 ASR、AEC 独立声道、元音口型、桌宠端音频播放<br/>大家快来<a href='https://www.yinmei.vip' target='_blank'>下载</a>尝试吧",
     "time": "2026-12-28 22:50"
   },
   {
