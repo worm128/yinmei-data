@@ -1,5 +1,29 @@
 [
   {
+    "title": "3.0.5正式版发布",
+    "icon": "https://img.icons8.com/?size=100&id=zSH66jP4NK8n&format=png&color=000000",
+    "description": "核心功能：<br>1. 外部 CLI 智能体接入：可接入 Claude Code、Codex、DSH、Hermes；支持任务派发与强指令（如 任务下达：xxx）、只读监测外部<br>
+   GUI 会话、对 Claude Code 权限请求提供 Hook<br>
+   审批、在后台右侧显示通知栏（含提示音和任务完成后自动回调吟美回复），并提供 /external-agents 设置页。<br>
+2. 日志查询页面：提供日志文件列表、尾部读取与增量实时刷新，支持按级别和关键词筛选，并新增 /logs/* 接口。<br>
+3. 桌面应用化启动：新增 yinmei-core-start.exe 图形启动器和托盘；用 uv<br>
+   自动检测并安装依赖；启动日志按日期切分；修复后台静态服务的多线程与连接超时问题。<br>
+4. 聊天体验：新增语音 QQ（调用 /say 返回音频地址并支持 speech_url）、任务下达与任务状态快捷指令、Markdown<br>
+   渲染修复、打断指令精确匹配、LLM 请求超时及多模态降级重试。<br>
+5. 桌宠与分析模块在线安装：桌宠支持在 Windows 上下载并静默安装；分析模块支持 Windows 上的 exe、Linux 上的 zip 和<br>
+   Docker 镜像三种安装方式，安装完成后自动填入启动路径并创建桌面快捷方式。<br>
+   桌宠：
+   - 3D 人物（VRM）接入、动作表情、口型、待机表现<br>
+- 拖拽/甩飞物理、贴边斜站、甩动聊天、碰撞音效、OBS 直播抓取<br>
+- 聊天面板重构、思考状态缩略、字幕和对话框样式自定义<br>
+- 第三方智能体头顶通知气泡、提示音、智能体设置页、实时日志页<br>
+- Qwen 云端 ASR、AEC 独立声道、元音口型、桌宠端音频播放<br>
+- 本地语音/声纹模型在线下载与自动开关保护<br>
+- 图形化启动页、依赖自动检测安装（uv 多源回退、失败诊断、每日日志）<br>
+- 透明闪动修复、内存优化等稳定性改进",
+    "time": "2026-11-25 20:00"
+  },
+  {
     "title": "最新3.0.3-Pre发布",
     "icon": "https://img.icons8.com/?size=100&id=zSH66jP4NK8n&format=png&color=000000",
     "description": "1、新增阿里百炼翻译能力，支持多国语言翻译<br/>2、加入软件商店，更多丰富软件提供下载<br/>3、聊天窗口优化连接显示<br/>4、修复win10日志颜色的问题<br/>大家快来<a href='https://www.yinmei.vip' target='_blank'>下载</a>尝试吧",
